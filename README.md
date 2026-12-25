@@ -37,6 +37,8 @@ Everything runs on one CPU core; the live analysis costs about 1–2 ms per 64 m
 
 ## Static build (no server — GitHub Pages)
 
+**Live:** <https://shree-133.github.io/shree-133/> — open it on a phone, tap *Start Singing*, allow the microphone.
+
 The same UI also runs with **no backend at all**: `frontend/src/audio/localAnalyzer.ts` is a
 TypeScript port of the Python analysis (YIN pitch, Krumhansl-Schmuckler key, band-energy onset tempo,
 pauses), and the accompaniment engine is already client-side.
