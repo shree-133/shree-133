@@ -1,0 +1,14 @@
+# Core backend (lightweight, runs on CPU-only hosts such as a small Replit instance)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+numpy>=1.26
+httpx>=0.27
+python-multipart>=0.0.9
+
+# Optional live lyrics, engine 1: local Whisper on CPU (installed separately):
+#   pip install faster-whisper
+# Optional live lyrics, engine 2: Sarvam AI speech-to-text (no extra package):
+#   set SARVAM_API_KEY in the environment
+
+# Tests
+pytest>=8

@@ -1,0 +1,65 @@
+{
+ "license": "CC BY 3.0",
+ "source": "https://github.com/gleitz/midi-js-soundfonts (FluidR3_GM.sf2 by Frank Wen)",
+ "instruments": {
+  "piano": {
+   "36": "samples/piano/C2.mp3",
+   "40": "samples/piano/E2.mp3",
+   "44": "samples/piano/Ab2.mp3",
+   "48": "samples/piano/C3.mp3",
+   "52": "samples/piano/E3.mp3",
+   "56": "samples/piano/Ab3.mp3",
+   "60": "samples/piano/C4.mp3",
+   "64": "samples/piano/E4.mp3",
+   "68": "samples/piano/Ab4.mp3",
+   "72": "samples/piano/C5.mp3",
+   "76": "samples/piano/E5.mp3",
+   "80": "samples/piano/Ab5.mp3",
+   "84": "samples/piano/C6.mp3",
+   "88": "samples/piano/E6.mp3",
+   "92": "samples/piano/Ab6.mp3",
+   "96": "samples/piano/C7.mp3"
+  },
+  "guitar": {
+   "40": "samples/guitar/E2.mp3",
+   "44": "samples/guitar/Ab2.mp3",
+   "48": "samples/guitar/C3.mp3",
+   "52": "samples/guitar/E3.mp3",
+   "56": "samples/guitar/Ab3.mp3",
+   "60": "samples/guitar/C4.mp3",
+   "64": "samples/guitar/E4.mp3",
+   "68": "samples/guitar/Ab4.mp3",
+   "72": "samples/guitar/C5.mp3",
+   "76": "samples/guitar/E5.mp3",
+   "80": "samples/guitar/Ab5.mp3",
+   "84": "samples/guitar/C6.mp3",
+   "88": "samples/guitar/E6.mp3"
+  },
+  "bass": {
+   "28": "samples/bass/E1.mp3",
+   "32": "samples/bass/Ab1.mp3",
+   "36": "samples/bass/C2.mp3",
+   "40": "samples/bass/E2.mp3",
+   "44": "samples/bass/Ab2.mp3",
+   "48": "samples/bass/C3.mp3",
+   "52": "samples/bass/E3.mp3",
+   "56": "samples/bass/Ab3.mp3",
+   "60": "samples/bass/C4.mp3"
+  },
+  "strings": {
+   "36": "samples/strings/C2.mp3",
+   "40": "samples/strings/E2.mp3",
+   "44": "samples/strings/Ab2.mp3",
+   "48": "samples/strings/C3.mp3",
+   "52": "samples/strings/E3.mp3",
+   "56": "samples/strings/Ab3.mp3",
+   "60": "samples/strings/C4.mp3",
+   "64": "samples/strings/E4.mp3",
+   "68": "samples/strings/Ab4.mp3",
+   "72": "samples/strings/C5.mp3",
+   "76": "samples/strings/E5.mp3",
+   "80": "samples/strings/Ab5.mp3",
+   "84": "samples/strings/C6.mp3"
+  }
+ }
+}
